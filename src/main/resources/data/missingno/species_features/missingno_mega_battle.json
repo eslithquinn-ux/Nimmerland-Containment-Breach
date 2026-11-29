@@ -1,8 +1,9 @@
 {
-  "type": "battle_flag",
-  "keys": [
-    "mega"
+  "pokemon": [
+    "missingno:missingno",
+    "missingno:missingno_admin"
   ],
-  "default": "false",
-  "isAspect": true
+  "features": [
+    "mega_evolution"
+  ]
 }
