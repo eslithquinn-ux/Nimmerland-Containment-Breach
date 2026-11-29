@@ -1,0 +1,8 @@
+{
+  "type": "battle_flag",
+  "keys": [
+    "mega"
+  ],
+  "default": "false",
+  "isAspect": true
+}

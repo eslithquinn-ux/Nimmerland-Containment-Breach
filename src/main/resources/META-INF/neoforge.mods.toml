@@ -3,7 +3,7 @@ loaderVersion="[2,)"
 license="MIT"
 [[mods]]
 modId="missingno"
-version="0.2.0-alpha"
+version="0.2.3-alpha"
 displayName="Nimmerland: Containment Breach"
 authors="SnKDaisuke (original), Nimmerland (unofficial port)"
 description="Experimental NeoForge port of Cobblemon MissingNo."

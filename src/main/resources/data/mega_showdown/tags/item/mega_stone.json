@@ -1,1 +1,7 @@
-{"replace": false, "values": ["missingno:missingnoite"]}
+{
+  "replace": false,
+  "values": [
+    "missingno:missingnoite",
+    "missingno:missingnoite_admin"
+  ]
+}

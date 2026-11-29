@@ -172,6 +172,107 @@
       "labels": [
         "mega"
       ]
+    },
+    {
+      "name": "Admin",
+      "aspects": [
+        "admin"
+      ],
+      "baseStats": {
+        "hp": 4945,
+        "attack": 4997,
+        "defence": 4997,
+        "special_attack": 4997,
+        "special_defence": 4997,
+        "speed": 4997
+      },
+      "riding": {
+        "seats": [
+          {
+            "locator": "seat_1",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "handsBusy": false
+          }
+        ],
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/bird",
+            "infiniteStamina": "true",
+            "infiniteAltitude": "true",
+            "speedExpr": "12.0",
+            "glideSpeedExpr": "1.0",
+            "accelerationExpr": "1.5",
+            "stats": {
+              "SPEED": "100-100",
+              "ACCELERATION": "100-100",
+              "STAMINA": "100-100",
+              "SKILL": "100-100",
+              "JUMP": "100-100"
+            }
+          }
+        }
+      },
+      "dynamaxBlocked": true
+    },
+    {
+      "name": "MegaAdmin",
+      "aspects": [
+        "admin",
+        "mega"
+      ],
+      "baseStats": {
+        "hp": 4945,
+        "attack": 4997,
+        "defence": 4997,
+        "special_attack": 4997,
+        "special_defence": 4997,
+        "speed": 4997
+      },
+      "riding": {
+        "seats": [
+          {
+            "locator": "seat_1",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "handsBusy": false
+          }
+        ],
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/bird",
+            "infiniteStamina": "true",
+            "infiniteAltitude": "true",
+            "speedExpr": "12.0",
+            "glideSpeedExpr": "1.0",
+            "accelerationExpr": "1.5",
+            "stats": {
+              "SPEED": "100-100",
+              "ACCELERATION": "100-100",
+              "STAMINA": "100-100",
+              "SKILL": "100-100",
+              "JUMP": "100-100"
+            }
+          }
+        }
+      },
+      "dynamaxBlocked": true,
+      "primaryType": "normal",
+      "secondaryType": "ghost",
+      "height": 30,
+      "weight": 1280,
+      "baseScale": 1.0,
+      "hitbox": {
+        "width": 1.6,
+        "height": 2.75,
+        "fixed": false
+      }
     }
   ]
 }

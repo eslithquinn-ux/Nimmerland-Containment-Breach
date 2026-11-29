@@ -1,8 +1,10 @@
 {
   "pokemon": [
-    "missingno:missingno"
+    "missingno:missingno",
+    "missingno:missingno_admin"
   ],
   "features": [
-    "mega_evolution"
+    "mega_evolution",
+    "missingno_mega_battle"
   ]
 }

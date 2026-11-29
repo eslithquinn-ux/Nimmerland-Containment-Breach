@@ -37,6 +37,45 @@
           "texture": "missingno:textures/pokemon/missingno/missingno_mega_emissive.png"
         }
       ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "poser": "missingno:missingno",
+      "model": "missingno:missingno.geo",
+      "texture": "missingno:textures/pokemon/missingno/missingno_shiny.png",
+      "sprites": {
+        "portrait": "missingno:textures/gui/sprites/missingno_shiny.png",
+        "profile": "missingno:textures/gui/sprites/missingno_shiny.png"
+      },
+      "layers": [
+        {
+          "name": "signal",
+          "emissive": true,
+          "texture": "missingno:textures/pokemon/missingno/missingno_emissive_shiny.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny"
+      ],
+      "poser": "missingno:missingno_mega",
+      "model": "missingno:missingno_mega.geo",
+      "texture": "missingno:textures/pokemon/missingno/missingno_mega_shiny.png",
+      "sprites": {
+        "portrait": "missingno:textures/gui/sprites/missingno_mega_shiny.png",
+        "profile": "missingno:textures/gui/sprites/missingno_mega_shiny.png"
+      },
+      "layers": [
+        {
+          "name": "signal",
+          "emissive": true,
+          "texture": "missingno:textures/pokemon/missingno/missingno_mega_emissive_shiny.png"
+        }
+      ]
     }
   ]
 }
