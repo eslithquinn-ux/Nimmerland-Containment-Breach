@@ -1,0 +1,76 @@
+{
+  "rootBone": "missingno",
+  "portraitScale": 1.0,
+  "portraitTranslation": [
+    0,
+    -0.8,
+    0
+  ],
+  "profileScale": 0.7,
+  "profileTranslation": [
+    0,
+    0.35,
+    0
+  ],
+  "firstPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.35,
+      0
+    ]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [
+      0,
+      0.6,
+      1.2
+    ]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [
+      0,
+      0.6,
+      1.2
+    ]
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('missingno', 'cry')",
+    "special": "q.bedrock_stateful('missingno', 'special')",
+    "physical": "q.bedrock_stateful('missingno', 'physical')",
+    "recoil": "q.bedrock_stateful('missingno', 'recoil')",
+    "faint": "q.bedrock_stateful('missingno', 'faint')"
+  },
+  "poses": {
+    "idle": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "HOVER",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.bedrock('missingno', 'idle')"
+      ]
+    },
+    "moving": {
+      "poseTypes": [
+        "WALK",
+        "FLY",
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('missingno', 'fly')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('missingno', 'sleep')"
+      ]
+    }
+  }
+}

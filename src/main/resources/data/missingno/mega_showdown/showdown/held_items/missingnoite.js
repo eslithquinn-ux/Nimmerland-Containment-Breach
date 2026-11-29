@@ -1,0 +1,1 @@
+({name: "MissingNoite", megaStone: {"missingno:MissingNo": "missingno:MissingNo-Mega", "MissingNo": "MissingNo-Mega"}, itemUser: ["missingno:MissingNo", "MissingNo"], onTakeItem(item, source) { return !item.megaStone?.[source.baseSpecies.baseSpecies]; }, gen: 6, isNonstandard: "Past"})

@@ -1,0 +1,177 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 0,
+  "name": "MissingNo",
+  "primaryType": "normal",
+  "secondaryType": "flying",
+  "maleRatio": -1,
+  "height": 24,
+  "weight": 640,
+  "pokedex": [
+    "missingno.species.missingno.desc"
+  ],
+  "labels": [
+    "custom",
+    "missingno"
+  ],
+  "aspects": [],
+  "abilities": [
+    "download"
+  ],
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseStats": {
+    "hp": 100,
+    "attack": 100,
+    "defence": 100,
+    "special_attack": 100,
+    "special_defence": 100,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 100,
+  "experienceGroup": "medium_fast",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "baseFriendship": 50,
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 1.7,
+    "height": 2.15,
+    "fixed": false
+  },
+  "dynamaxBlocked": true,
+  "behaviour": {
+    "moving": {
+      "fly": {
+        "canFly": true
+      },
+      "walk": {
+        "canWalk": false
+      },
+      "swim": {
+        "avoidsWater": true
+      }
+    },
+    "combat": {
+      "willDefendSelf": true,
+      "willDefendOwner": false,
+      "willFlee": false
+    }
+  },
+  "moves": [
+    "1:tackle",
+    "1:thundershock",
+    "15:psybeam",
+    "25:recover",
+    "40:triattack",
+    "55:shadowball",
+    "70:hyperbeam",
+    "tm:protect",
+    "tm:thunderbolt",
+    "tm:icebeam",
+    "tm:shadowball",
+    "tm:psychic",
+    "tm:recover"
+  ],
+  "evolutions": [],
+  "riding": {
+    "seats": [
+      {
+        "locator": "seat_1",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "handsBusy": false
+      }
+    ],
+    "behaviours": {
+      "AIR": {
+        "key": "cobblemon:air/bird",
+        "infiniteStamina": "true",
+        "infiniteAltitude": "true",
+        "speedExpr": "12.0",
+        "glideSpeedExpr": "1.0",
+        "accelerationExpr": "1.5",
+        "stats": {
+          "SPEED": "100-100",
+          "ACCELERATION": "100-100",
+          "STAMINA": "100-100",
+          "SKILL": "100-100",
+          "JUMP": "100-100"
+        }
+      }
+    }
+  },
+  "forms": [
+    {
+      "name": "Mega",
+      "aspects": [
+        "mega"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "attack": 100,
+        "defence": 100,
+        "special_attack": 100,
+        "special_defence": 100,
+        "speed": 100
+      },
+      "riding": {
+        "seats": [
+          {
+            "locator": "seat_1",
+            "offset": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "handsBusy": false
+          }
+        ],
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/bird",
+            "infiniteStamina": "true",
+            "infiniteAltitude": "true",
+            "speedExpr": "12.0",
+            "glideSpeedExpr": "1.0",
+            "accelerationExpr": "1.5",
+            "stats": {
+              "SPEED": "100-100",
+              "ACCELERATION": "100-100",
+              "STAMINA": "100-100",
+              "SKILL": "100-100",
+              "JUMP": "100-100"
+            }
+          }
+        }
+      },
+      "dynamaxBlocked": true,
+      "primaryType": "normal",
+      "secondaryType": "ghost",
+      "height": 30,
+      "weight": 1280,
+      "baseScale": 1.0,
+      "hitbox": {
+        "width": 1.6,
+        "height": 2.75,
+        "fixed": false
+      },
+      "requiredItem": "MissingNoite",
+      "labels": [
+        "mega"
+      ]
+    }
+  ]
+}

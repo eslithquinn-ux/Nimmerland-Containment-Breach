@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+[[mods]]
+modId="missingno"
+version="0.2.0-alpha"
+displayName="Nimmerland: Containment Breach"
+authors="SnKDaisuke (original), Nimmerland (unofficial port)"
+description="Experimental NeoForge port of Cobblemon MissingNo."
+
+[[dependencies.missingno]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.265,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.missingno]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.missingno]]
+modId="cobblemon"
+type="required"
+versionRange="[1.8.4,1.8.5)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.missingno]]
+modId="mega_showdown"
+type="required"
+versionRange="[1.3.3,1.3.4)"
+ordering="AFTER"
+side="BOTH"
