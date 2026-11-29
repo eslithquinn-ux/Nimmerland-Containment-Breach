@@ -4,7 +4,6 @@
     "missingno:missingno_admin"
   ],
   "features": [
-    "mega_evolution",
-    "missingno_mega_battle"
+    "mega_evolution"
   ]
 }
