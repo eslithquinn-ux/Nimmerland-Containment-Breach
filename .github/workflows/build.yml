@@ -27,6 +27,43 @@ jobs:
       - name: Build mod
         run: gradle build --no-daemon
 
+      - name: Verify MissingNo 1.4 compatibility resources in built JAR
+        run: |
+          python3 - <<'PY'
+          import glob, json, zipfile
+          jars = glob.glob("build/libs/*.jar")
+          assert len(jars) == 1, f"Expected exactly one mod JAR, got {jars}"
+          with zipfile.ZipFile(jars[0]) as z:
+              paths = set(z.namelist())
+              required = [
+                  "META-INF/neoforge.mods.toml",
+                  "dev/nimmerland/containmentbreach/ContainmentBreach.class",
+                  "data/missingno/species/missingno.json",
+                  "data/missingno/species/missingno_admin.json",
+                  "data/missingno/held_items/missingnoite.js",
+                  "data/missingno/held_items/missingnoiteadmin.js",
+                  "data/missingno/mega_showdown/mega/missingnoite.json",
+                  "data/missingno/mega_showdown/mega/missingnoite_admin.json",
+                  "data/mega_showdown/tags/item/mega_stone.json",
+                  "assets/missingno/bedrock/pokemon/resolvers/missingno/0_missingno.json",
+                  "assets/missingno/bedrock/pokemon/resolvers/missingno_admin/0_missingno_admin.json",
+              ]
+              missing = [p for p in required if p not in paths]
+              assert not missing, f"Missing packaged resources: {missing}"
+              meta = z.read("META-INF/neoforge.mods.toml").decode()
+              assert 'versionRange="[1.4,1.5)"' in meta, "Wrong Mega Showdown version requirement"
+              for name, species in [("missingnoite", "MissingNo"), ("missingnoite_admin", "MissingNoAdministrator")]:
+                  obj = json.loads(z.read(f"data/missingno/mega_showdown/mega/{name}.json"))
+                  assert obj["pokemons"] == [species], f"{name}: wrong Mega species mapping"
+              stone_tag = json.loads(z.read("data/mega_showdown/tags/item/mega_stone.json"))
+              assert {"missingno:missingnoite", "missingno:missingnoite_admin"} <= set(stone_tag["values"])
+              code = z.read("dev/nimmerland/containmentbreach/ContainmentBreach.class")
+              assert b"mega_showdown:registry_type_component" in code
+              assert b"mega_showdown:registry_location_component" in code
+              assert b"registerRemap" in code
+          print(f"Verified packaging: {jars[0]}")
+          PY
+
       - name: Upload compiled mod
         uses: actions/upload-artifact@v4
         with:
